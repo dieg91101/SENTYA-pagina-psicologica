@@ -1,0 +1,115 @@
+:root{
+    --lavandaobscuro:#7f4ca5;
+    --lavandaneutro:#b57edc;
+    --lavandaclaro:#dbb6ee;
+    --verdeclaro:#5ccb5f;
+    --verdementaclaro:#d0fdd7;
+    --verdementaneutro:#9bfab0;
+    --fondo:#f7e9ff;
+}
+
+body{   
+    padding:0;
+    margin:0;
+    height:100vh;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.encabezado{
+    background-color: var(--lavandaobscuro);
+    display:grid;
+    grid-template-columns: 50% 50%;
+    height:10%;
+}
+
+.encabezado h1{
+    color:white;
+    padding-left:15px;
+    padding-top:15px;
+}
+
+.menu{
+    display:flex;
+    justify-content:end;
+    padding-right:25px;
+    padding-top:15px;
+}
+
+.menu .a{
+    text-decoration:none;
+    font-size:25px;
+    color:white;
+    background-color:var(--lavandaobscuro);
+    border:0;
+    padding-top:20px;
+    height:55px;
+}
+
+.menu .a:hover{
+    font-size:30px;
+    background-color:white;
+    color:var(--lavandaobscuro);
+    border-radius:10px;
+    transition-duration:0.9s;
+}
+
+.pacientes{
+    display:grid;
+    grid-template-columns: 25% 25% 25% 25%;
+}
+
+.presentacion h2{
+    color:var(--lavandaobscuro);
+    font-size:30px;
+    margin-left:5%;
+}
+
+.presentacion a{
+    text-decoration:none;
+    color: var(--lavandaobscuro);
+    font-size:25px;
+    margin-left:10%;
+}
+
+.presentacion a:hover{
+    font-size:30px;
+    transition-duration:0.9s;
+}
+
+.contenedor{
+    margin-left:5%;
+    margin-right:5%;
+    margin-top:10%;
+    margin-bottom:10%;
+}
+
+.contenedor .cabeza{
+    height:75px;
+    background-color:var(--lavandaobscuro);
+    border-radius:5px 5px 0 0;
+}
+
+.contenedor .paciente{
+    padding-top:5px;
+    padding-bottom:5px;
+    background-color:var(--lavandaneutro);
+}
+
+.contenedor .paciente p{
+    margin-left:15px;
+    color:white;
+    font-size:20px;
+}
+
+.contenedor .pie{
+    display:flex;
+    justify-content:end;
+    background-color:var(--lavandaclaro);
+    border-radius: 0 0 5px 5px;
+}
+
+.contenedor .pie p{
+    padding-top:5px;
+    margin-right:5%;
+    color:var(--lavandaobscuro);
+}

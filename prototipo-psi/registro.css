@@ -1,0 +1,111 @@
+:root{
+    --lavandaobscuro:#7f4ca5;
+    --lavandaneutro:#b57edc;
+    --lavandaclaro:#dbb6ee;
+    --verdeclaro:#5ccb5f;
+    --verdementaclaro:#d0fdd7;
+    --verdementaneutro:#9bfab0;
+    --fondo:#f7e9ff;
+}
+
+body{
+    padding:0;
+    margin:0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.encabezado{
+    display:grid;
+    grid-template-columns: 50% 50%;
+    height:10%;
+    background-color:var(--lavandaobscuro);
+}
+
+.encabezado h1{
+    color:white;
+    padding-left:15px;
+    padding-top:15px;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-between;
+    padding-right:25px;
+    padding-top:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:25px;
+    color:white;
+    padding-top:20px;
+    height:55px;
+}
+
+.menu a:hover{
+    font-size:30px;
+    color:var(--lavandaobscuro);
+    background-color:white;
+    border-radius:5px;
+    transition-duration:0.9s;
+}
+
+.contenedor{
+    margin-left:15%;
+    margin-top:5%;
+}
+
+.contenedor .subcontenedor img{
+    width:75%;
+    height:80%;
+    border-radius:15px 0px 0px 15px;
+}
+
+.contenedor .subcontenedor form{
+    background-color:varr(--lavandaclaro);
+}
+
+.subcontenedor{
+    display:grid;
+    grid-template-columns: 50% 50%;
+    
+}
+
+.form{
+    margin-right:15%;
+}
+
+.form form{
+    margin-right:20%;
+    /*margin-top:15%;*/
+    text-align:center;
+}
+
+.form .ttt{
+    font-size:25px;
+}
+
+.form .subtitulo{
+    color:rgb(148, 148, 148);
+    font-size:20px;
+}
+
+.form .input{
+    font-size:20px;
+}
+
+.form form .inp{
+    background-color:var(--fondo);
+    border:1px solid rgba(179, 179, 179, 0.76);
+    border-radius:5px;
+    height:25px;
+    width:300px;
+}
+
+.boton{
+    background-color: var(--lavandaclaro);
+    border:2px solid var(--fondo);
+    border-radius:5px;
+    width:100px;
+    height:25px;
+}
