@@ -1,0 +1,182 @@
+:root{
+    --lavandaobscuro:#7f4ca5;
+    --lavandaneutro:#b57edc;
+    --lavandaclaro:#dbb6ee;
+    --verdeclaro:#5ccb5f;
+    --verdementaclaro:#d0fdd7;
+    --verdementaneutro:#9bfab0;
+    --fondo:#f7e9ff;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    padding:0;
+    margin:0;
+    height:100vh;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.encabezado{
+    background-color:var(--lavandaobscuro);
+    display:grid;
+    grid-template-columns:50% 50%;
+    height:10%;
+}
+
+.encabezado h1{
+    color:white;
+    padding-left:15px;
+    padding-top:15px;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-between;
+    padding-right:25px;
+    padding-top:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:25px;
+    color:white;
+    padding-top:20px;
+    height:55px;
+}
+
+.menu a:hover{
+    font-size:30px;
+    background-color:white;
+    color:var(--lavandaobscuro);
+    border-radius:10px;
+    transition-duration:0.9s;
+}
+
+.opciones{
+    display:grid;
+    grid-template-columns:55% 45%;
+    height:5%;
+    background-color:white;
+    padding-bottom:15px;
+}
+
+.opciones .nosotros{
+    display:flex;
+    justify-content:space-between;
+    padding-left:15px;
+}
+
+.opciones .nosotros a{
+    text-decoration:none;
+    font-size:23px;
+    padding-top:15px;
+}
+
+.presentacion{
+    display:grid;
+    background-color:var(--fondo);
+    grid-template-columns:50% 50%;
+    height:70%;
+}
+
+.presentacion .resumen{
+    margin-left:15%;
+    margin-right:15%;
+    color:var(--lavandaobscuro);
+}
+
+.presentacion .resumen h2{
+    padding-top:15%;
+    font-size:30px;
+}
+
+.presentacion .resumen p{
+    font-size:25px;
+}
+
+.imgpresentacion img{
+    width:300px;
+    height:400px;
+    padding-left:25%;
+    padding-top:5%;
+    padding-bottom:5%;
+}
+
+.mision{
+    display:grid;
+    grid-template-columns:50% 50%;
+    padding-top:5%;
+    padding-bottom:5%;
+}
+
+.mision .imgmision img{
+    width:400px;
+    height:400px;
+    margin-left:15%;
+}
+
+.mision .resumenmision{
+    color:var(--lavandaobscuro);
+}
+
+.mision .resumenmision h2{
+    margin-top:10%;
+    font-size:30px;
+}
+
+.mision .resumenmision p{
+    font-size:25px;
+}
+
+.vision{
+    display:grid;
+    grid-template-columns:50% 50%;
+    padding-top:5%;
+    padding-bottom:5%;
+}
+
+.vision .imgvision img{
+    width:400px;
+    height:400px;
+    margin-left:25%;    
+}
+
+.vision .resumenvision{
+    margin-left:5%;
+    color:var(--lavandaobscuro);
+}
+
+.vision .resumenvision h2{
+    margin-top:10%;
+    font-size:30px;
+}
+
+.vision .resumenvision p{
+    font-size:25px;
+}
+
+.quienes{
+    display:grid;
+    grid-template-columns:50% 50%;
+    color:var(--lavandaobscuro);
+    padding-top:5%;
+    padding-bottom:5%;
+}
+
+.quienes .imgquienes img{
+    width:400px;
+    height:500px;
+    margin-left:15%;
+}
+
+.quienes .resumenquienes h2{
+    margin-top:10%;
+    font-size:30px;
+}
+
+.quienes .resumenquienes p{
+    font-size:25px;
+}

@@ -1,0 +1,54 @@
+:root{
+    --lavandaobscuro:#7f4ca5;
+    --lavandaneutro:#b57edc;
+    --lavandaclaro:#dbb6ee;
+    --verdeclaro:#5ccb5f;
+    --verdementaclaro:#d0fdd7;
+    --verdementaneutro:#9bfab0;
+    --fondo:#f7e9ff;
+}
+
+body{
+    padding:0;
+    margin:0;
+    height:100vh;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.encabezado{
+    background-color:var(--lavandaobscuro);
+    display:grid;
+    grid-template-columns:50% 50%;
+    height:10%;
+}
+
+.encabezado h1{
+    color:white;
+    padding-left:15px;
+    padding-top:15px;
+}
+
+.menu{
+    display:flex;
+    justify-content:end;
+    padding-right:25px;
+    padding-top:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:25px;
+    color:white;
+    background-color:var(--lavandaobscuro);
+    border:0;
+    padding-top:20px;
+    height:55px;
+}
+
+.menu a:hover{
+    font-size:30px;
+    background-color:white;
+    color:var(--lavandaobscuro);
+    border-radius:10px;
+    transition-duration:0.9s;
+}
