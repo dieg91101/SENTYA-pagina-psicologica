@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+    <div class="encabezado">
+        <div class="titulo">
+            <h1>SENTYA</h1>
+        </div>
+        <div class="menu">
+            <a href="principal.html">Inicio</a>
+            <a href="registropaciente.html">Registro pacientes</a>
+            <a href="iniciosesion.html">Iniciar sesión</a>
+        </div>
+    </div>
+    <div class="contenedor">
+        <div class="subcontenedor">
+            <div class="img">
+                <img src="1.png">
+            </div>
+            <div class="form">
+                <form action="registropsicologo.php" method="GET">
+                    <img>
+                    <p class="ttt">Bienvenido!</p>
+                    <p class="subtitulo">Aquí te puedes registrar como profesional en salud mental para ser parte de SENTYA</p>
+                    <p class="input">Nombre de Usuario</p>
+                    <input type="text" name="nombreusuario" id="" placeholder="Nombre de Usuario" class="inp">
+                    <p class="input">Nombre</p>
+                    <input type="text" name="nombre" id="" class="inp" placeholder="Nombre">
+                    <p class="input">Apellido Paterno</p>
+                    <input type="text" name="apellidop" id="" class="inp" placeholder="Apellido Paterno">
+                    <p class="input">Apellido Materno</p>
+                    <input type="text" name="apellidom" id="" class="inp" placeholder="Apellido Materno">
+                    <p class="input">Fecha de nacimiento</p>
+                    <input type="date" name="fechanacimiento" id="" class="inp">
+                    <p class="input">Cédula profesional</p>
+                    <input type="text" name="cedula" id="" class="inp" placeholder="Cédula profesional">
+                    <p class="input">Correo</p>
+                    <input type="email" name="correo" id="" class="inp" placeholder="Correo">
+                    <p class="input">Contraseña</p>
+                    <input type="password" name="contraseña" id="" class="inp" placeholder="Contraseña"><br><br>
+                    <input type="submit" value="Registrar" class="boton">
+                    <input type="reset" value="Limpiar" class="boton">
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
